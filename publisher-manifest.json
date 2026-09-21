@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "47f1c1e089cf1019e3e059ba",
+  "owner": "neejxxpus",
+  "repo": "page-1ef6414e162973b552982048",
+  "title": "泡芙",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "1ef6414e162973b552982048",
+      "a": "泡芙",
+      "b": "2027最新官网",
+      "entity": "泡芙",
+      "brand": "泡芙",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "133dc54edc2dae2f47ee2979fb4975387d3ed5b196d22856c2e4d236ca904b60",
+      "content": {
+        "primary_entity": "泡芙",
+        "keyword1": "泡芙",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选客户端：手机、电脑、路由器与电视盒各有对应订阅方式。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "从设备数量与月流量出发，挑一档泡芙套餐开始配置。",
+          "AI_CLOSING_TITLE": "选好套餐再出发",
+          "AI_DESCRIPTION": "，泡芙围绕设备数量与月流量设计了三档订阅方案。基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备，含 IPLC 专线与游戏加速优化；团队版每月 1000GB、支持 20 台设备，配 VIP 高带宽节点与定制路由。年付可省两个月费用，客户端覆盖手机、电脑、路由器与电视盒。",
+          "AI_FEATURES_INTRO": "从流量、设备数和线路类型三个角度对比套餐，更容易找到合适的档位。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 适合单人手机加电脑；旗舰版每月 300GB 适合多设备流媒体与游戏。",
+          "AI_FEATURE_TEXT_2": "基础版 3 台、旗舰版 5 台、团队版 20 台设备，按家庭或团队规模选择在线数。",
+          "AI_FEATURE_TEXT_3": "旗舰版含 IPLC 专线与全节点流媒体解锁；团队版提供 VIP 高带宽节点和定制路由。",
+          "AI_FEATURE_TITLE_1": "按流量挑档位",
+          "AI_FEATURE_TITLE_2": "按设备数选方案",
+          "AI_FEATURE_TITLE_3": "按线路选体验",
+          "AI_GUIDE_INTRO": "先确定套餐，再核对设备适配，最后导入订阅开始使用。",
+          "AI_GUIDE_TITLE": "三步完成配置",
+          "AI_HERO_INTRO": "泡芙为不同设备规模提供订阅方案：从单人手机电脑到团队多端并发，三档套餐分别匹配 100GB、300GB、1000GB 月流量。按设备数量与使用场景选择，Yearly 付费可节省两个月费用，客户端导入订阅即可开始使用。",
+          "AI_HERO_SUBTITLE": "按设备与流量匹配方案",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖单人至团队",
+          "AI_HIGHLIGHT_2": "年付可省两个月费用",
+          "AI_HIGHLIGHT_3": "旗舰版含 IPLC 专线",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年；对比流量、设备数与线路权益即可选档。",
+          "AI_PLANS_TITLE": "对比三档套餐",
+          "AI_STEP_TEXT_1": "按设备数量与月流量需求，从基础版、旗舰版、团队版中确定一档。",
+          "AI_STEP_TEXT_2": "核对常用设备的系统版本与客户端兼容要求，确认可正常导入订阅。",
+          "AI_STEP_TEXT_3": "在对应客户端中导入订阅链接，按客户端文档完成节点选择与连接。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "泡芙加速套餐",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备、旗舰版 5 台、团队版 20 台同时在线。选择时按日常需要连接的手机、电脑、平板数量估算，留出少量余量即可。",
+          "AI_FAQ_ANSWER_2": "年付方案更划算：基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，相比月付省下约两个月费用，适合确定长期使用的用户。",
+          "AI_FAQ_ANSWER_3": "旗舰版提供全节点原生流媒体解锁与 IPLC 专线游戏加速优化，基础版解锁基础流媒体。对画质和延迟有要求时优先考虑旗舰版。",
+          "AI_FAQ_ANSWER_4": "可以。在客户端或设备中新建订阅配置并粘贴订阅链接后更新节点即可。不同客户端操作路径略有差异，可对照对应客户端文档完成导入。",
+          "AI_FAQ_ANSWER_5": "基础版适合 1 至 3 台设备轻度使用；旗舰版适合 5 台设备以内、有流媒体和游戏需求；团队版面向 20 台设备以内的小团队或工作室。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "一个套餐可以同时连接几台设备？",
+          "AI_FAQ_QUESTION_2": "月付和年付哪个更划算？",
+          "AI_FAQ_QUESTION_3": "旗舰版比基础版多了哪些功能？",
+          "AI_FAQ_QUESTION_4": "如何在客户端中导入订阅？",
+          "AI_FAQ_QUESTION_5": "不同套餐分别适合什么使用场景？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "gqwwnoo.cn",
+    "host": "gqwwnoo.cn"
+  },
+  "file_hashes": {
+    "index.html": "ecbd222357719fb470827c5cf71783dbe9967fe8e9666a571d8ddb1706fc54ed",
+    "sitemap.xml": "455bbc1660d231fb59343c6c43d518145bf6ea53b60d18005e5ba13c41b72d32",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "ca2a47849043d4dff5c4a888fec43d8827e4685560a3030c5a048ddb0f83bab2",
+    "robots.txt": "32f1b5c9509e3375e6b5d865d13f703dc10c74e5ccb888a7c974e0385c72d9e4",
+    "61f82d77a88e32ef11f0bd8a6edf9181.txt": "555cf5ce3dc987de81a35a868d87f1bfd83a5d69d19a2a4ec786efec7fdcd387"
+  },
+  "revision": "f2183d9c55efe192054895c5743820e8f20691c16fcf343d4ba97edcbafcb40e"
+}
